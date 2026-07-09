@@ -4,5 +4,4 @@ redis==5.0.1
 django-celery-beat==2.6.0
 psycopg2-binary==2.9.9
 dj-database-url==2.1.0
-python-environ==0.4.54
 django-environ==0.11.2
